@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KIK - Kreativitas, Inovasi, & Kewirausahaan</title>
+    <!-- Memuat Tailwind CSS CDN untuk styling yang cepat dan responsif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Memuat Icon Lucide untuk ikon-ikon yang keren -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Mengatur konfigurasi Tailwind dan Font Inter -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'kik-primary': '#4f46e5', // Indigo 600
+                        'kik-accent': '#14b8a6', // Teal 500
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Menggunakan font Inter secara default */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f8f8; /* Latar belakang abu-abu muda */
+        }
+        /* Efek hover untuk kartu */
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- HEADER & NAVIGASI -->
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-kik-primary tracking-tight">KIK <span class="text-kik-accent text-sm font-light">Edukasi</span></h1>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#kreativitas" class="text-gray-600 hover:text-kik-primary transition duration-150">Kreativitas</a>
+                <a href="#inovasi" class="text-gray-600 hover:text-kik-primary transition duration-150">Inovasi</a>
+                <a href="#kewirausahaan" class="text-gray-600 hover:text-kik-primary transition duration-150">Kewirausahaan</a>
+                <a href="#kontak" class="text-gray-600 hover:text-kik-primary transition duration-150">Hubungi Kami</a>
+            </nav>
+            <button id="menu-toggle" class="md:hidden text-gray-600 hover:text-kik-primary focus:outline-none">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+        <!-- Menu Navigasi Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-4 space-y-2 bg-gray-50 border-t">
+            <a href="#kreativitas" class="block text-gray-700 hover:bg-indigo-50 hover:text-kik-primary p-2 rounded-md transition duration-150">Kreativitas</a>
+            <a href="#inovasi" class="block text-gray-700 hover:bg-indigo-50 hover:text-kik-primary p-2 rounded-md transition duration-150">Inovasi</a>
+            <a href="#kewirausahaan" class="block text-gray-700 hover:bg-indigo-50 hover:text-kik-primary p-2 rounded-md transition duration-150">Kewirausahaan</a>
+            <a href="#kontak" class="block text-gray-700 hover:bg-indigo-50 hover:text-kik-primary p-2 rounded-md transition duration-150">Hubungi Kami</a>
+        </div>
+    </header>
+
+    <!-- BAGIAN UTAMA (HERO SECTION) -->
+    <section class="bg-kik-primary/95 text-white py-20 md:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <i data-lucide="sparkles" class="w-12 h-12 text-kik-accent mx-auto mb-4"></i>
+            <h2 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">
+                Mulai Perjalanan Inovatif Anda Hari Ini
+            </h2>
+            <p class="text-xl md:text-2xl font-light mb-8 max-w-3xl mx-auto opacity-90">
+                Kembangkan pola pikir kreatif, wujudkan ide inovatif, dan bangun usaha yang sukses.
+            </p>
+            <a href="#kreativitas" class="inline-block bg-kik-accent hover:bg-teal-400 text-gray-900 font-bold py-3 px-8 rounded-full shadow-lg transition duration-300 transform hover:scale-105">
+                Jelajahi Modul Pembelajaran
+            </a>
+        </div>
+    </section>
+
+    <!-- BAGIAN TIGA PILAR KIK -->
+    <section id="kreativitas" class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-3xl md:text-4xl font-extrabold text-center text-gray-900 mb-12">Tiga Pilar Utama KIK</h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <!-- KARTU 1: KREATIVITAS -->
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-yellow-500 card-hover transition duration-300">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <i data-lucide="lightbulb" class="w-10 h-10 text-yellow-500 flex-shrink-0"></i>
+                        <h4 class="text-2xl font-bold text-gray-900">Kreativitas</h4>
+                    </div>
+                    <p class="text-gray-600 mb-4">
+                        Kemampuan untuk menghasilkan ide-ide baru, orisinal, dan tidak terduga. Ini adalah fondasi dari setiap inovasi.
+                    </p>
+                    <ul class="text-gray-700 space-y-2">
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 text-kik-accent mr-2"></i> Teknik Brainstorming</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 text-kik-accent mr-2"></i> Berpikir Lateral</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 text-kik-accent mr-2"></i> Peta Pikiran (Mind Mapping)</li>
+                    </ul>
+                </div>
+
+                <!-- KARTU 2: INOVASI -->
+                <div id="inovasi" class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-kik-accent card-hover transition duration-300">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <i data-lucide="rocket" class="w-10 h-10 text-kik-accent flex-shrink-0"></i>
+                        <h4 class="text-2xl font-bold text-gray-900">Inovasi</h4>
+                    </div>
+                    <p class="text-gray-600 mb-4">
+                        Proses mengubah ide kreatif menjadi produk, layanan, atau metode yang dapat memberikan nilai tambah bagi pasar.
+                    </p>
+                    <ul class="text-gray-700 space-y-2">
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 text-kik-accent mr-2"></i> Desain Berpusat Pengguna (HCD)</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 text-kik-accent mr-2"></i> Model Bisnis Kanvas</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 text-kik-accent mr-2"></i> Prototyping Cepat</li>
+                    </ul>
+                </div>
+
+                <!-- KARTU 3: KEWIRAUSAHAAN -->
+                <div id="kewirausahaan" class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-kik-primary card-hover transition duration-300">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <i data-lucide="briefcase" class="w-10 h-10 text-kik-primary flex-shrink-0"></i>
+                        <h4 class="text-2xl font-bold text-gray-900">Kewirausahaan</h4>
+                    </div>
+                    <p class="text-gray-600 mb-4">
+                        Tindakan mengambil risiko finansial untuk memulai dan mengelola bisnis baru, seringkali didorong oleh inovasi.
+                    </p>
+                    <ul class="text-gray-700 space-y-2">
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 text-kik-accent mr-2"></i> Analisis Pasar & Kompetitor</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 text-kik-accent mr-2"></i> Pemasaran Digital Dasar</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 text-kik-accent mr-2"></i> Manajemen Keuangan Startup</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- BAGIAN TENTANG KAMI/MOTTO -->
+    <section class="bg-gray-100 py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-3xl font-bold text-gray-900 mb-4">Misi Kami</h3>
+            <blockquote class="text-xl italic text-gray-600 border-l-4 border-kik-accent pl-4">
+                "Setiap orang adalah seorang pencipta. Tugas kami adalah membekali Anda dengan alat untuk mengubah imajinasi menjadi realitas yang berdampak."
+            </blockquote>
+            <p class="mt-6 text-gray-500 font-medium">
+                — Guru KIK Anda.
+            </p>
+        </div>
+    </section>
+
+    <!-- BAGIAN CALL TO ACTION (CTA) -->
+    <section class="bg-kik-accent py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-3xl md:text-4xl font-bold text-white mb-4">Siap Memulai Bisnis Impian Anda?</h3>
+            <p class="text-xl text-white opacity-90 mb-8">
+                Jangan hanya bermimpi, mulailah beraksi. Kurikulum KIK kami akan memandu Anda langkah demi langkah.
+            </p>
+            <a href="mailto:info@kik-edukasi.com" class="inline-block bg-white hover:bg-gray-100 text-kik-primary font-bold py-3 px-8 rounded-full shadow-xl transition duration-300 transform hover:scale-105">
+                Daftar Sekarang
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="kontak" class="bg-gray-900 text-white py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="md:flex md:justify-between md:items-center">
+                <div class="mb-4 md:mb-0">
+                    <p class="text-lg font-semibold">KIK Edukasi</p>
+                    <p class="text-sm text-gray-400">Pusat Pembelajaran Kreativitas, Inovasi & Kewirausahaan</p>
+                </div>
+                <div class="space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-150"><i data-lucide="twitter" class="w-5 h-5 inline-block"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-150"><i data-lucide="linkedin" class="w-5 h-5 inline-block"></i></a>
+                    <a href="mailto:info@kik-edukasi.com" class="text-gray-400 hover:text-white transition duration-150"><i data-lucide="mail" class="w-5 h-5 inline-block"></i></a>
+                </div>
+            </div>
+            <div class="mt-8 pt-4 border-t border-gray-700">
+                <p class="text-sm text-gray-500">&copy; 2025 KIK Edukasi. Hak Cipta Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LOGIKA JAVASCRIPT UNTUK TOGGLE MENU MOBILE DAN INISIALISASI ICON LUCIDE -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Inisialisasi ikon Lucide
+            lucide.createIcons();
+
+            // Logika Toggle Menu Mobile
+            const menuToggle = document.getElementById('menu-toggle');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            menuToggle.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Menyembunyikan menu setelah mengklik tautan (untuk pengalaman mobile yang lebih baik)
+            const mobileLinks = mobileMenu.querySelectorAll('a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // Smooth scrolling untuk tautan navigasi
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
